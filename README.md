@@ -2,6 +2,10 @@
 
 Painel de carro no Nintendo 3DS com os sensores do seu PC em tempo real, pela rede local.
 
+![Telas do PC Dash: velocímetros, resumo, detalhes e ajustes](docs/painel-exemplo.png)
+
+*Ilustração feita a partir do código do app, com valores de exemplo.*
+
 - **Velocímetros com ponteiro** (atual, média e máxima dos últimos 5 minutos) e quatro visores configuráveis.
 - **16 medidas**: temperatura, uso, clock e consumo de CPU e GPU, RAM, VRAM, VRM, placa-mãe, fans e rede.
 - **Abas** de resumo, núcleos, discos e ajustes. Medidas e cor ficam salvas no cartão SD.
