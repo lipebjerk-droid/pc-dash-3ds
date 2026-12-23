@@ -52,6 +52,10 @@ UDP na porta 45454, um pacote de texto por segundo: `PCDASH1` na primeira linha 
 
 Os dados não são criptografados: use em uma rede de confiança.
 
+## Licença
+
+[MIT](LICENSE): pode usar, modificar e distribuir à vontade, mantendo o aviso de licença. As ferramentas e bibliotecas de terceiros abaixo têm licenças próprias.
+
 ## Créditos
 
 [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), [libctru](https://github.com/devkitPro/libctru), [citro2d](https://github.com/devkitPro/citro2d), makerom e bannertool.
